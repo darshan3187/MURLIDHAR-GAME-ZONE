@@ -5,6 +5,7 @@ import {
   ChevronDown, Trophy, Users, Clock,
   Wifi, Coffee, Shield, Check, MessageCircle, Headphones, Crown, Tv2, Monitor
 } from 'lucide-react';
+import { Analytics } from '@vercel/analytics/react';
 
 /* Inline Instagram SVG (not in this lucide-react version) */
 const InstagramIcon = ({ className }) => (
@@ -325,6 +326,7 @@ export default function App() {
         <Contact />
       </main>
       <Footer />
+      <Analytics />
     </div>
   );
 }
